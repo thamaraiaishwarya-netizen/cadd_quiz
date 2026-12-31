@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "flask",
+  "rewrites": [
+    {
+      "source": "/((?!api/|assets/|favicon\\.svg$|favicon\\.ico$|.*\\.(?:js|css|png|jpg|jpeg|svg|gif|webp|ico|woff2?|ttf|json|txt|map)$).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
